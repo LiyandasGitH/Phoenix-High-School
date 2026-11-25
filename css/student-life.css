@@ -213,7 +213,7 @@
 
 .life-jump-links {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     margin: 2.5rem 0 4.5rem;
     border-top: 1px solid var(--border-color);
     border-bottom: 1px solid var(--border-color);
@@ -246,13 +246,6 @@
     color: var(--primary-red);
 }
 
-.life-jump-links a span {
-    color: var(--secondary-slate);
-    font-size: 0.9rem;
-    letter-spacing: 0;
-    text-transform: none;
-}
-
 .life-block-heading {
     display: flex;
     align-items: center;
@@ -270,23 +263,26 @@
     letter-spacing: -0.035em;
 }
 
-.life-number {
-    display: grid;
-    width: 54px;
-    height: 54px;
-    flex: 0 0 54px;
-    place-items: center;
-    border-radius: 50%;
-    background: rgba(139, 0, 0, 0.09);
-    color: var(--primary-red);
-    font-size: 0.9rem;
-    font-weight: 850;
-}
-
 .life-sport-grid {
     display: grid;
-    grid-template-columns: minmax(0, 1.45fr) minmax(280px, 0.8fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 1.5rem;
+}
+
+.life-sport-block {
+    container-type: inline-size;
+}
+
+@container (max-width: 58rem) {
+    .life-sport-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@container (max-width: 40rem) {
+    .life-sport-grid {
+        grid-template-columns: 1fr;
+    }
 }
 
 .life-activity-source {
@@ -301,6 +297,37 @@
     font-weight: 750;
     text-decoration: underline;
     text-underline-offset: 0.15em;
+}
+
+.life-culture-block {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 2rem;
+    align-items: center;
+    margin-top: 3rem;
+    border-block: 1px solid var(--border-color);
+    padding: 1.5rem 0;
+}
+
+.life-culture-copy {
+    max-width: 62ch;
+}
+
+.life-culture-copy h3 {
+    margin: 0 0 0.5rem;
+    color: var(--secondary-slate);
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    letter-spacing: -0.035em;
+}
+
+.life-culture-copy p:last-child {
+    margin: 0;
+    color: var(--text-muted);
+    line-height: 1.7;
+}
+
+.life-culture-block > .life-text-link {
+    margin-top: 0;
 }
 
 .life-extra-spotlight {
@@ -388,25 +415,7 @@
 }
 
 .life-netball-card {
-    position: relative;
-    overflow: hidden;
     border-top: 4px solid var(--accent-gold);
-}
-
-.life-netball-mark {
-    position: absolute;
-    top: 0.6rem;
-    right: 1rem;
-    color: rgba(217, 119, 6, 0.12);
-    font-size: 7rem;
-    font-weight: 900;
-    letter-spacing: -0.1em;
-    line-height: 1;
-}
-
-.life-netball-card .card-body {
-    position: relative;
-    z-index: 1;
 }
 
 .life-text-link {
@@ -475,19 +484,13 @@
     z-index: 1;
 }
 
-.life-card-index {
+.life-card-label {
     position: relative;
     z-index: 1;
     color: var(--accent-gold);
     font-size: 0.86rem;
     font-weight: 850;
     letter-spacing: 0.1em;
-}
-
-.life-card-index span {
-    margin-left: 0.4rem;
-    color: #CBD5E1;
-    font-size: 0.68rem;
 }
 
 .life-orbit {
@@ -687,9 +690,18 @@
         min-height: 360px;
     }
 
-    .life-sport-grid {
-        grid-template-columns: minmax(0, 1.2fr) minmax(260px, 0.8fr);
+    .life-jump-links {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
     }
+
+    .life-jump-links a:nth-child(3n + 1) {
+        border-left: 0;
+    }
+
+    .life-jump-links a:nth-child(n + 4) {
+        border-top: 1px solid var(--border-color);
+    }
+
 }
 
 @media (max-width: 768px) {
@@ -723,21 +735,25 @@
     }
 
     .life-jump-links {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         margin: 2rem 0 3.5rem;
     }
 
-    .life-jump-links a:nth-child(3) {
+    .life-jump-links a:nth-child(2n + 1) {
         border-left: 0;
+    }
+
+    .life-jump-links a:nth-child(3n + 1):not(:first-child) {
+        border-left: 1px solid var(--border-color);
+    }
+
+    .life-jump-links a:nth-child(n + 3) {
         border-top: 1px solid var(--border-color);
     }
 
-    .life-jump-links a:nth-child(4) {
-        border-top: 1px solid var(--border-color);
-    }
-
-    .life-sport-grid {
+    .life-culture-block {
         grid-template-columns: 1fr;
+        gap: 0.75rem;
     }
 
     .life-extra-spotlight {
