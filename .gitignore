@@ -6,6 +6,10 @@
 ## secrets
 .env
 .log
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
 
 ## build tools
 target/

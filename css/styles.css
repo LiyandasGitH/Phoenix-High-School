@@ -112,6 +112,19 @@ ul {
     border-bottom: 1px solid var(--border-color);
 }
 
+.faq-section {
+    background-image:
+        linear-gradient(rgba(18, 30, 46, 0.64), rgba(18, 30, 46, 0.64)),
+        url("../images/Attentive%20Students%20in%20a%20Bright%20School%20Assembly.png");
+    background-position: center;
+    background-size: cover;
+}
+
+.faq-section .section-title,
+.faq-section .section-subtitle {
+    color: #fff;
+}
+
 .section-header {
     text-align: center;
     max-width: 700px;
@@ -429,7 +442,7 @@ ul {
    ================================================== */
 /* Hero Section */
 .hero {
-    background: linear-gradient(135deg, rgba(30, 41, 59, 0.9) 0%, rgba(139, 0, 0, 0.8) 100%), 
+    background: linear-gradient(135deg, rgba(30, 41, 59, 0.9) 0%, rgba(139, 0, 0, 0.8) 100%),
                 url('../images/hero-banner.jpg') center/cover no-repeat;
     color: var(--white);
     padding: 5rem 0 6rem;
@@ -786,11 +799,106 @@ ul {
     font-size: 0.78rem;
 }
 
-.contact-layout {
+.contact-options-section .contact-layout {
     display: grid;
-    grid-template-columns: minmax(280px, 0.8fr) minmax(0, 1.35fr);
-    gap: 2rem;
-    align-items: start;
+    grid-template-areas: "info form";
+    grid-template-columns: minmax(280px, 0.8fr) minmax(0, 1.4fr);
+    gap: 0;
+    align-items: stretch;
+    border-radius: var(--radius-lg);
+    box-shadow: 0 21px 41px -13px rgba(0, 0, 0, 0.18);
+    overflow: hidden;
+}
+
+.contact-options-section {
+    --contact-yellow: #ffc72c;
+}
+
+.contact-options-section .section-title::after {
+    background-color: var(--contact-yellow);
+}
+
+.contact-options-section .contact-form-card {
+    grid-area: form;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.contact-options-section .contact-info-card {
+    height: 100%;
+    border: 0;
+    border-top: 6px solid var(--contact-yellow);
+    border-radius: 0;
+    background: var(--primary-red);
+    box-shadow: none;
+    color: rgba(255, 255, 255, 0.86);
+}
+
+.contact-options-section .contact-sidebar {
+    grid-area: info;
+    align-content: stretch;
+    gap: 0;
+}
+
+.contact-options-section .contact-form-card:hover,
+.contact-options-section .contact-info-card:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.contact-options-section .contact-info-card .card-body {
+    padding: 2rem;
+}
+
+.contact-options-section .contact-info-card .badge-red {
+    border-color: rgba(255, 255, 255, 0.55);
+    background: rgba(255, 255, 255, 0.12);
+    color: var(--white);
+}
+
+.contact-options-section .contact-info-card .contact-card-heading,
+.contact-options-section .contact-info-card .contact-detail dd,
+.contact-options-section .contact-info-card .contact-detail dd a {
+    color: var(--white);
+}
+
+.contact-options-section .contact-info-card .contact-detail dt,
+.contact-options-section .contact-info-card .contact-hours-note {
+    color: rgba(255, 255, 255, 0.76);
+}
+
+.contact-options-section .contact-info-card .contact-detail dt {
+    color: var(--contact-yellow);
+}
+
+.contact-options-section .contact-info-card .contact-detail {
+    border-color: rgba(255, 199, 44, 0.5);
+}
+
+.contact-options-section .contact-info-card .contact-whatsapp-link {
+    min-height: 48px;
+    border-color: var(--contact-yellow);
+    background: var(--contact-yellow);
+    color: var(--secondary-slate);
+    font-weight: 700;
+}
+
+.contact-options-section .contact-info-card .contact-whatsapp-link:hover,
+.contact-options-section .contact-info-card .contact-whatsapp-link:focus-visible {
+    border-color: #e5aa00;
+    background: #e5aa00;
+    color: var(--secondary-slate);
+}
+
+.contact-options-section .contact-form-card .btn-primary {
+    min-height: 48px;
+    border: 2px solid var(--contact-yellow);
+}
+
+.contact-options-section .contact-form-card .btn-primary:focus-visible {
+    outline: 3px solid var(--contact-yellow);
+    outline-offset: 3px;
 }
 
 .contact-form-card .card-body,
@@ -1754,4 +1862,13 @@ textarea:focus-visible {
 
 [hidden] {
    display: none !important; 
+}
+
+@media (max-width: 768px) {
+    .contact-options-section .contact-layout {
+        grid-template-areas:
+            "info"
+            "form";
+        grid-template-columns: minmax(0, 1fr);
+    }
 }

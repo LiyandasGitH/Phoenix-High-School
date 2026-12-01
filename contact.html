@@ -118,7 +118,7 @@
             </div>
         </section>
 
-        <section class="section" aria-labelledby="contact-options-title">
+        <section class="section contact-options-section" aria-labelledby="contact-options-title">
             <div class="container">
                 <div class="section-header">
                     <h2 class="section-title" id="contact-options-title">How can we help?</h2>
@@ -150,13 +150,7 @@
                             </div>
                         </section>
 
-                        <section class="contact-welcome">
-                            <p class="contact-welcome-mark" aria-hidden="true">“</p>
-                            <h2>Every conversation opens a door.</h2>
-                            <p>We look forward to welcoming learners, families, and friends of Phoenix.</p>
-                        </section>
                     </aside>
-
                     <section class="card contact-form-card" id="send-message" aria-labelledby="message-title">
                         <div class="card-body">
                             <span class="badge badge-red">Send a message</span>
@@ -210,62 +204,47 @@
                 <div class="section-header">
                     <h2 class="section-title" id="facebook-reviews-title">Hear from Phoenix families</h2>
                     <p class="section-subtitle">
-                        Follow the latest public updates from Phoenix Secondary School below. For community recommendations,
-                        visit the school’s Facebook page directly.
+                        Read recommendations shared on the official Phoenix Secondary School Facebook Page.
                     </p>
                 </div>
 
-                <div class="contact-facebook-card">
-                    <div class="contact-facebook-copy">
-                        <span class="contact-facebook-icon" aria-hidden="true">
-                            <i class="fa-brands fa-facebook-f"></i>
-                        </span>
-                        <p class="contact-facebook-eyebrow">The official school page</p>
-                        <h3>Stay connected with Phoenix</h3>
-                        <p>
-                            See school announcements, campus moments and the latest conversations from our Facebook community.
-                            Facebook’s live Page embed displays public timeline posts; recommendations can be read on Facebook.
-                        </p>
-                        <a class="contact-facebook-link"
-                           href="https://www.facebook.com/p/Phoenix-Secondary-School-Manenberg-100057652381114/reviews/"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            Read recommendations on Facebook
-                            <span aria-hidden="true">↗</span>
+                <div class="facebook-reviews" data-facebook-reviews>
+                    <div class="facebook-reviews-topline">
+                        <div class="facebook-reviews-identity">
+                            <span class="contact-facebook-icon" aria-hidden="true"><i class="fa-brands fa-facebook-f"></i></span>
+                            <div>
+                                <p class="contact-facebook-eyebrow">Official Facebook Page</p>
+                                <h3>Recommendations from our community</h3>
+                            </div>
+                        </div>
+                        <a class="contact-facebook-link" href="https://www.facebook.com/profile.php?id=100057652381114" target="_blank" rel="noopener noreferrer">
+                            Visit Phoenix on Facebook <span aria-hidden="true">↗</span>
                         </a>
-                        <a class="contact-facebook-page-link"
-                           href="https://www.facebook.com/p/Phoenix-Secondary-School-Manenberg-100057652381114/"
-                           target="_blank"
-                           rel="noopener noreferrer">Visit the Phoenix Facebook page</a>
                     </div>
 
-                    <div class="contact-facebook-widget" aria-label="Live Facebook updates from Phoenix Secondary School">
-                        <iframe
-                            src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fp%2FPhoenix-Secondary-School-Manenberg-100057652381114%2F&amp;tabs=timeline&amp;width=500&amp;height=680&amp;small_header=true&amp;adapt_container_width=true&amp;hide_cover=false&amp;show_facepile=true"
-                            width="500"
-                            height="680"
-                            style="border:none;overflow:hidden"
-                            scrolling="no"
-                            frameborder="0"
-                            allow="encrypted-media; picture-in-picture; web-share"
-                            title="Live Facebook timeline for Phoenix Secondary School"
-                            loading="lazy"
-                            referrerpolicy="strict-origin-when-cross-origin">
-                            <p>Facebook updates are available on the <a href="https://www.facebook.com/p/Phoenix-Secondary-School-Manenberg-100057652381114/">Phoenix Secondary School Facebook page</a>.</p>
-                        </iframe>
+                    <div class="review-carousel-controls">
+                        <p class="review-carousel-status" data-review-status role="status" aria-live="polite">Recommendations will appear here.</p>
+                        <div class="review-carousel-buttons" data-review-controls hidden>
+                            <button class="review-carousel-button" type="button" data-review-prev aria-label="Show previous recommendations" aria-controls="review-carousel-track">←</button>
+                            <button class="review-carousel-button" type="button" data-review-next aria-label="Show more recommendations" aria-controls="review-carousel-track">→</button>
+                        </div>
                     </div>
+                    <div class="review-carousel" role="region" aria-roledescription="carousel" aria-label="Facebook recommendations">
+                        <div class="review-carousel-track" id="review-carousel-track" data-review-track tabindex="0"></div>
+                    </div>
+                    <noscript><p>Enable JavaScript to view recommendations here. You can <a href="https://www.facebook.com/profile.php?id=100057652381114" target="_blank" rel="noopener noreferrer">visit the Phoenix Facebook Page</a> directly.</p></noscript>
                 </div>
             </div>
         </section>
 
-        <section class="section section-alt" id="visit-us" aria-labelledby="visit-heading">
+        <section class="section section-alt" id="visit-us" aria-label="Visit Phoenix Secondary School">
             <div class="container">
                 
                 <div class="visit-layout">
                     <div class="map-frame">
                         <iframe
-                            src="https://maps.google.com/maps?q=Phoenix%20Secondary%20School%2C%20Silverstream%20Road%2C%20Manenberg%2C%20Cape%20Town&z=15&output=embed"
-                            title="Google Map showing Phoenix Secondary School in Manenberg; use the directions form above to show a route"
+                            src="https://maps.google.com/maps?q=Phoenix%20Secondary%20School%2C%20Silverstream%20Road%2C%20Manenberg%2C%20Cape%20Town&t=k&z=15&output=embed"
+                            title="Satellite map showing Phoenix Secondary School on Silverstream Road in Manenberg, Cape Town"
                             loading="lazy"
                             referrerpolicy="no-referrer-when-downgrade"
                             allowfullscreen>
@@ -275,7 +254,7 @@
             </div>
         </section>
 
-        <section class="section" aria-labelledby="faq-heading">
+        <section class="section faq-section" aria-labelledby="faq-heading">
             <div class="container faq-container">
                 <div class="section-header">
                     <h2 class="section-title" id="faq-heading">Frequently asked questions</h2>
@@ -284,7 +263,7 @@
                 <div class="faq-list">
                     <details class="faq-item">
                         <summary>Where is Phoenix Secondary School?</summary>
-                        <p>Our campus is on Silverstream Road, Manenberg, Cape Town, 7764. Enter your starting address above the map to view directions on this page.</p>
+                        <p>Our campus is on Silverstream Road, Manenberg, Cape Town, 7764. Use the map below to view the school’s location.</p>
                     </details>
                     <details class="faq-item">
                         <summary>How can I speak with the school office?</summary>
@@ -366,5 +345,6 @@
         </div>
     </footer>
     <script src="js/contact.js" defer></script>
+    <script src="js/facebook-reviews.js" defer></script>
 </body>
 </html>

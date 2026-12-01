@@ -4,26 +4,6 @@
     padding-block: clamp(3.5rem, 7vw, 5.5rem);
 }
 
-.contact-facebook-card {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(18rem, 31.25rem);
-    align-items: center;
-    gap: clamp(2rem, 5vw, 4.5rem);
-    width: 100%;
-    max-width: 68rem;
-    margin-inline: auto;
-    padding: clamp(1.25rem, 3vw, 2.75rem);
-    border: 1px solid var(--border-color);
-    border-radius: var(--radius-lg);
-    background: var(--white);
-    box-shadow: var(--shadow-md);
-}
-
-.contact-facebook-copy {
-    min-width: 0;
-    max-width: 27rem;
-}
-
 .contact-facebook-icon {
     display: inline-grid;
     width: 3rem;
@@ -43,20 +23,6 @@
     font-weight: 800;
     letter-spacing: 0.12em;
     text-transform: uppercase;
-}
-
-.contact-facebook-copy h3 {
-    margin: 0 0 0.9rem;
-    color: var(--secondary-slate);
-    font-size: clamp(1.75rem, 3vw, 2.35rem);
-    line-height: 1.15;
-}
-
-.contact-facebook-copy > p:not(.contact-facebook-eyebrow) {
-    max-width: 31rem;
-    margin: 0 0 1.5rem;
-    color: var(--text-muted);
-    line-height: 1.75;
 }
 
 .contact-facebook-link {
@@ -82,39 +48,229 @@
     color: var(--white);
 }
 
-.contact-facebook-link:focus-visible,
-.contact-facebook-page-link:focus-visible {
+.contact-facebook-link:focus-visible {
     outline: 3px solid var(--accent-gold);
     outline-offset: 3px;
 }
 
-.contact-facebook-page-link {
-    display: table;
-    margin-top: 1rem;
-    color: var(--primary-red);
-    font-size: 0.9rem;
-    font-weight: 700;
-    text-decoration: underline;
-    text-underline-offset: 0.2em;
+.facebook-reviews {
+    width: 100%;
+    max-width: 68rem;
+    margin-inline: auto;
+    padding: clamp(1.25rem, 3vw, 2.5rem);
+    border: 1px solid var(--border-color);
+    border-top: 5px solid var(--accent-gold);
+    border-radius: var(--radius-lg);
+    background: var(--white);
+    box-shadow: var(--shadow-md);
 }
 
-.contact-facebook-widget {
-    width: 100%;
+.facebook-reviews-topline,
+.facebook-reviews-identity,
+.review-carousel-controls,
+.review-carousel-buttons,
+.review-card-heading,
+.review-card-footer {
+    display: flex;
+    align-items: center;
+}
+
+.facebook-reviews-topline,
+.review-carousel-controls,
+.review-card-heading,
+.review-card-footer {
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.facebook-reviews-identity {
     min-width: 0;
-    max-width: 31.25rem;
-    justify-self: end;
+    gap: 1rem;
+}
+
+.facebook-reviews-identity .contact-facebook-icon {
+    flex: 0 0 3rem;
+    margin: 0;
+}
+
+.facebook-reviews-identity h3 {
+    margin: 0;
+    color: var(--secondary-slate);
+    font-size: clamp(1.15rem, 2vw, 1.5rem);
+    line-height: 1.25;
+}
+
+.facebook-reviews-identity .contact-facebook-eyebrow {
+    margin-bottom: .3rem;
+}
+
+.review-carousel-controls {
+    margin: 1.5rem 0 .85rem;
+}
+
+.review-carousel-status {
+    min-height: 1.5em;
+    margin: 0;
+    color: var(--text-muted);
+    font-size: .9rem;
+}
+
+.review-carousel-buttons {
+    flex: 0 0 auto;
+    gap: .5rem;
+}
+
+.review-carousel-button {
+    display: inline-grid;
+    width: 2.75rem;
+    height: 2.75rem;
+    place-items: center;
+    border: 1px solid var(--border-color);
+    border-radius: 50%;
+    background: var(--white);
+    color: var(--primary-red);
+    font: inherit;
+    font-size: 1.25rem;
+    cursor: pointer;
+}
+
+.review-carousel-button:hover:not(:disabled) {
+    border-color: var(--primary-red);
+    background: var(--primary-red);
+    color: var(--white);
+}
+
+.review-carousel-button:disabled {
+    opacity: .45;
+    cursor: not-allowed;
+}
+
+.review-carousel {
     overflow: hidden;
+}
+
+.review-carousel-track {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    padding: .2rem .1rem 1rem;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-color: var(--accent-gold) var(--bg-light);
+    scrollbar-width: thin;
+}
+
+.review-card {
+    display: flex;
+    min-height: 15.5rem;
+    flex: 0 0 calc((100% - 2rem) / 3);
+    flex-direction: column;
+    scroll-snap-align: start;
+    padding: 1.25rem;
     border: 1px solid var(--border-color);
     border-radius: var(--radius-md);
-    background: var(--bg-light);
+    border-bottom: 4px solid var(--accent-gold);
+    background: #fff;
 }
 
-.contact-facebook-widget iframe {
-    display: block;
-    width: 100%;
-    max-width: 31.25rem;
-    height: 42.5rem;
-    border: 0;
+.review-card-heading {
+    align-items: flex-start;
+}
+
+.reviewer-name {
+    margin: 0;
+    color: var(--secondary-slate);
+    font-size: 1rem;
+    font-weight: 750;
+    overflow-wrap: anywhere;
+}
+
+.review-date {
+    flex: 0 0 auto;
+    color: var(--text-muted);
+    font-size: .78rem;
+}
+
+.recommendation-badge {
+    display: inline-flex;
+    align-items: center;
+    align-self: flex-start;
+    margin: 1rem 0 .75rem;
+    padding: .35rem .6rem;
+    border-radius: 999px;
+    background: rgba(255, 199, 44, .22);
+    color: var(--secondary-slate);
+    font-size: .78rem;
+    font-weight: 750;
+}
+
+.recommendation-badge::before {
+    width: .45rem;
+    height: .45rem;
+    margin-right: .45rem;
+    border-radius: 50%;
+    background: var(--primary-red);
+    content: "";
+}
+
+.recommendation-badge.is-negative {
+    background: #f1f3f5;
+}
+
+.recommendation-badge.is-negative::before {
+    background: var(--text-muted);
+}
+
+.review-text {
+    margin: 0 0 1rem;
+    color: var(--text-main);
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+}
+
+.review-text.is-empty {
+    color: var(--text-muted);
+    font-style: italic;
+}
+
+.review-card-footer {
+    margin-top: auto;
+    padding-top: .9rem;
+    border-top: 1px solid var(--border-color);
+}
+
+.review-source {
+    color: var(--primary-red);
+    font-size: .82rem;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: .18em;
+}
+
+.review-source-note {
+    color: var(--text-muted);
+    font-size: .78rem;
+}
+
+.review-carousel-button:focus-visible,
+.review-source:focus-visible {
+    outline: 3px solid var(--accent-gold);
+    outline-offset: 3px;
+}
+
+@media (max-width: 900px) {
+    .review-card { flex-basis: calc((100% - 1rem) / 2); }
+}
+
+@media (max-width: 620px) {
+    .facebook-reviews-topline { align-items: flex-start; flex-direction: column; }
+    .facebook-reviews-topline > .contact-facebook-link { width: 100%; }
+    .review-card { min-height: 13rem; flex-basis: 100%; }
+    .review-card-heading { flex-wrap: wrap; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .review-carousel-track { scroll-behavior: auto; }
 }
 
 /* Let the map span the full width of the Visit Us section. */
@@ -150,30 +306,7 @@
     max-width: none;
 }
 
-@media (max-width: 820px) {
-    .contact-facebook-card {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 2rem;
-    }
-
-    .contact-facebook-copy {
-        max-width: 42rem;
-    }
-
-    .contact-facebook-widget {
-        justify-self: center;
-    }
-}
-
 @media (max-width: 520px) {
-    .contact-facebook-card {
-        padding: 1.15rem;
-    }
-
-    .contact-facebook-widget iframe {
-        height: 38rem;
-    }
-
     .contact-facebook-link {
         width: 100%;
         text-align: center;
