@@ -250,24 +250,8 @@
 
 .life-sport-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1.5rem;
-}
-
-.life-sport-block {
-    container-type: inline-size;
-}
-
-@container (max-width: 58rem) {
-    .life-sport-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-}
-
-@container (max-width: 40rem) {
-    .life-sport-grid {
-        grid-template-columns: 1fr;
-    }
 }
 
 .life-activity-source {
@@ -645,7 +629,9 @@
 
     .life-section-heading .section-subtitle {
         margin-top: 1rem;
-    }.life-extra-spotlight {
+    }
+
+    .life-extra-spotlight {
         grid-template-columns: 1fr 1.2fr;
     }
 
@@ -741,10 +727,6 @@
 }
 
 
-.life-sport-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
 .life-activity-card[id] {
     scroll-margin-top: calc(var(--header-height) + 1rem);
 }
@@ -802,6 +784,10 @@
         width: min(100%, 42rem);
         margin-inline: auto;
     }
+
+    .life-sport-grid {
+        grid-template-columns: 1fr;
+    }
 }
 
 @media (max-width: 600px) {
@@ -837,10 +823,6 @@
 
     .life-hero-visual {
         padding: 0.7rem 0.7rem 0.5rem 0;
-    }
-
-    .life-hero-visual img {
-        aspect-ratio: 1 / 1;
     }
 
     .life-hero-visual figcaption {
