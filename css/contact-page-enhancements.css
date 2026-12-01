@@ -117,12 +117,31 @@
     border: 0;
 }
 
-/* The map always fills the available Contact-page content width. */
+/* Let the map span the full width of the Visit Us section. */
+#visit-us {
+    padding: 0;
+    background: transparent;
+    border: 0;
+}
+
+#visit-us > .container {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+}
+
 #visit-us .visit-layout,
 #visit-us .map-frame {
     width: 100%;
     max-width: none;
     min-width: 0;
+}
+
+#visit-us .map-frame {
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
 }
 
 #visit-us .map-frame iframe {
