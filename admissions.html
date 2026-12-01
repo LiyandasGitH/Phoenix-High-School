@@ -11,6 +11,7 @@
         <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
         <link rel="manifest" href="site.webmanifest">
         <link rel="stylesheet" href="css/styles.css">
+        <link rel="stylesheet" href="css/admissions.css">
         <link rel="stylesheet"
               href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
         <script src="js/main.js" defer></script>
@@ -41,182 +42,157 @@
             </div>
         </header>
 
-        <!-- Main Content Container -->
-        <main class="container" style="padding-top: 2rem; padding-bottom: 3rem;">
+        <main id="main-content" class="container admissions-page">
 
-            <!-- Hero Header Section-->
-            <section class="card" style="background: linear-gradient(rgba(30, 41, 59, 0.85), rgba(15, 23, 42, 0.85)), url('images/assembly2.jpg') center/cover no-repeat; color: #FFFFFF; padding: 3.5rem 2.5rem; text-align: center; margin-bottom: 2rem; border-radius: 12px;">
-                <span class="badge badge-gold" style="margin-bottom: 0.75rem; display: inline-block;">WCED 2027 Academic Year</span>
-                <h1 style="font-size: 2.25rem; font-weight: 800; margin-bottom: 1rem; color: #FFFFFF;">Learner Admissions & Enrollment</h1>
-                <p style="max-width: 700px; margin: 0 auto 1.5rem auto; font-size: 1.05rem; color: #E2E8F0; line-height: 1.6;">
-                    Join Phoenix Secondary School. We welcome prospective Grade 8 through Grade 11 learners for the upcoming academic year. Follow our simple step-by-step enrollment process below.
-                </p>
-                <div tyle="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
-                <a href="#application-pack" class="btn btn-primary">Download Application Pack (PDF)</a>
-                <a href="contact.html" class="btn btn-secondary">Contact Admissions Office</a>
-                </div>
-            </section>
-
-            <!-- 1. 4-Step Enrollment Process -->
-            <section style="margin-bottom: 2.5rem;">
-                <div style="text-align: center; margin-bottom: 1.5rem;">
-                    <h2 style="font-size: 1.75rem; color: var(--secondary-slate, #1E293B); font-weight: 700;">4-Step Enrollment Process</h2>
-                    <p style="color: #64748B;">Follow these steps to complete your child's registration at Phoenix Secondary School</p>
-                </div>
-
-
-                <div class="grid-4" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.25rem;">
-                    <!-- Step 1 -->
-                    <div class="card" style="padding: 1.5rem; position: relative;">
-                        <span style="font-size: 2rem; font-weight: 800; color: var(--primary-red, #8B0000); opacity: 0.3; position: absolute; top: 1rem; right: 1rem;">01</span>
-                        <h3 style="font-size: 1.1rem; color: var(--secondary-slate, #1E293B); margin-bottom: 0.5rem; font-weight: 700;">Check WCED Dates</h3>
-                        <p style="font-size: 0.9rem; color: #475569; line-height: 1.5;">Monitor official Western Cape Education Department admission windows and on-site assistance pop-up centre dates.</p>
-                    </div>
-                    <!-- Step 2 -->
-                    <div class="card" style="padding: 1.5rem; position: relative;">
-                        <span style="font-size: 2rem; font-weight: 800; color: var(--primary-red, #8B0000); opacity: 0.3; position: absolute; top: 1rem; right: 1rem;">02</span>
-                        <h3 style="font-size: 1.1rem; color: var(--secondary-slate, #1E293B); margin-bottom: 0.5rem; font-weight: 700;">Prepare Documents</h3>
-                        <p style="font-size: 0.9rem; color: #475569; line-height: 1.5;">Gather all certified learner records, report cards, parent/guardian IDs, and municipal proof of residence.</p>
-                    </div>
-                    <!-- Step 3 -->
-                    <div class="card" style="padding: 1.5rem; position: relative;">
-                        <span style="font-size: 2rem; font-weight: 800; color: var(--primary-red, #8B0000); opacity: 0.3; position: absolute; top: 1rem; right: 1rem;">03</span>
-                        <h3 style="font-size: 1.1rem; color: var(--secondary-slate, #1E293B); margin-bottom: 0.5rem; font-weight: 700;">Submit Application</h3>
-                        <p style="font-size: 0.9rem; color: #475569; line-height: 1.5;">Deliver physical forms to our administration office on Silverstream Road or complete the WCED online portal application.</p>
-                    </div>
-                    <!-- Step 4 -->
-                    <div class="card" style="padding: 1.5rem; position: relative;">
-                        <span style="font-size: 2rem; font-weight: 800; color: var(--primary-red, #8B0000); opacity: 0.3; position: absolute; top: 1rem; right: 1rem;">04</span>
-                        <h3 style="font-size: 1.1rem; color: var(--secondary-slate, #1E293B); margin-bottom: 0.5rem; font-weight: 700;">Confirmation & Placement</h3>
-                        <p style="font-size: 0.9rem; color: #475569; line-height: 1.5;">Receive official registration acknowledgment and placement confirmation from the school administration.</p>
+            <section class="admissions-hero" aria-labelledby="admissions-title">
+                <div class="admissions-hero-content">
+                    <span class="badge badge-gold admissions-year">WCED 2027 Academic Year</span>
+                    <h1 id="admissions-title">Learner Admissions & Enrolment</h1>
+                    <p>Join Phoenix Secondary School. We welcome prospective Grade 8 through Grade 11 learners for the upcoming academic year. Follow the steps below to prepare an application.</p>
+                    <div class="admissions-hero-actions">
+                        <a href="#enrollment-process" class="btn btn-primary btn-lg">Explore the application steps</a>
+                        <a href="#application-pack" class="admissions-text-link">Request application information</a>
                     </div>
                 </div>
             </section>
 
-            <!-- 2. Required Documents & Subject Streams Grid -->
-            <div class="grid-2" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.5rem; margin-bottom: 2.5rem;">
+            <section id="enrollment-process" class="admissions-section" aria-labelledby="process-title">
+                <div class="admissions-section-heading">
+                    <span class="admissions-eyebrow">Getting started</span>
+                    <h2 id="process-title">The admissions process</h2>
+                    <p>Follow these four steps to complete your child's registration at Phoenix Secondary School.</p>
+                </div>
 
-                <!-- Required Documents Card-->
-                <div class="card" style="padding: 1.75rem;">
-                    <h3 style="font-size: 1.25rem; color: var(--secondary-slate, #1E293B); font-weight: 700; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
-                        📑 Mandatory Required Documentation
-                    </h3>
-                    <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.75rem;">
-                       <li style="display: flex; align-items: flex-start; gap: 0.5rem; font-size: 0.95rem; color: #334155;">
-                        <span style="color: #16A34A; font-weight: bold;">✓</span> Certified copy of Learner's Birth Certificate or Identity Document
-                       </li>
-                       <li style="display: flex; align-items: flex-start; gap: 0.5rem; font-size: 0.95rem; color: #334155;">
-                        <span style="color: #16A34A; font-weight: bold;">✓</span> Learner's most recent official Academic Term Report
-                       </li>
-                       <li style="display: flex; align-items: flex-start; gap: 0.5rem; font-size: 0.95rem; color: #334155;">
-                        <span style="color: #16A34A; font-weight: bold;">✓</span> Certified copy of Parent / Legal Guardian South African ID
-                       </li>
-                       <li style="display: flex; align-items: flex-start; gap: 0.5rem; font-size: 0.95rem; color: #334155;">
-                        <span style="color: #16A34A; font-weight: bold;">✓</span> Proof of residential address (utility bill or official affidavit)
-                       </li>
-                       <li style="display: flex; align-items: flex-start; gap: 0.5rem; font-size: 0.95rem; color: #334155;">
-                        <span style="color: #16A34A; font-weight: bold;">✓</span> Official Transfer Card (if transferring from another high school)
-                       </li>
+                <ol class="admissions-steps">
+                    <li class="card admissions-step">
+                        <span class="admissions-step-number" aria-hidden="true">01</span>
+                        <h3>Check WCED dates</h3>
+                        <p>Monitor official Western Cape Education Department admission windows and on-site assistance pop-up centre dates.</p>
+                    </li>
+                    <li class="card admissions-step">
+                        <span class="admissions-step-number" aria-hidden="true">02</span>
+                        <h3>Prepare documents</h3>
+                        <p>Gather certified learner records, report cards, parent or guardian IDs, and municipal proof of residence.</p>
+                    </li>
+                    <li class="card admissions-step">
+                        <span class="admissions-step-number" aria-hidden="true">03</span>
+                        <h3>Submit an application</h3>
+                        <p>Deliver physical forms to our administration office on Silverstream Road or apply through the WCED online portal.</p>
+                    </li>
+                    <li class="card admissions-step">
+                        <span class="admissions-step-number" aria-hidden="true">04</span>
+                        <h3>Receive confirmation</h3>
+                        <p>The school administration will provide registration acknowledgement and placement confirmation.</p>
+                    </li>
+                </ol>
+            </section>
+
+            <section class="admissions-info-grid" aria-label="Admissions requirements and subject pathways">
+                <section class="card admissions-info-card" aria-labelledby="documents-title">
+                    <span class="admissions-eyebrow">Before you apply</span>
+                    <h2 id="documents-title">Required documents</h2>
+                    <p class="admissions-card-intro">Prepare the following documents for the application:</p>
+                    <ul class="admissions-checklist">
+                        <li>Certified copy of the learner's birth certificate or identity document</li>
+                        <li>Learner's most recent official academic term report</li>
+                        <li>Certified copy of the parent or legal guardian's South African ID</li>
+                        <li>Proof of residential address, such as a utility bill or official affidavit</li>
+                        <li>Official transfer card, if transferring from another high school</li>
                     </ul>
+                </section>
+
+                <section class="card admissions-info-card" aria-labelledby="pathways-title">
+                    <span class="admissions-eyebrow">Grades 10-12</span>
+                    <h2 id="pathways-title">Subject pathways</h2>
+                    <div class="admissions-pathways">
+                        <article class="admissions-pathway">
+                            <h3>Science & Mathematics</h3>
+                            <p>Pure Mathematics, Physical Sciences, Life Sciences, Information Technology (CAT).</p>
+                        </article>
+                        <article class="admissions-pathway">
+                            <h3>Commerce & Business</h3>
+                            <p>Accounting, Business Studies, Economics, Mathematical Literacy.</p>
+                        </article>
+                        <article class="admissions-pathway">
+                            <h3>Humanities & Social Sciences</h3>
+                            <p>History, Geography, Life Orientation, Home Language & First Additional Language.</p>
+                        </article>
+                    </div>
+                </section>
+            </section>
+
+            <section id="application-pack" class="admissions-application" aria-labelledby="application-title">
+                <div class="admissions-application-copy">
+                    <span class="admissions-eyebrow">Need help applying?</span>
+                    <h2 id="application-title">Request the application pack</h2>
+                    <p>Contact the school for printable registration forms, subject choice guidelines, and the school policy overview. Please confirm current application dates with the WCED.</p>
                 </div>
-
-                <!-- FET Subject Pathways Card -->
-                <div class="card" style="padding: 1.75rem;">
-                    <h3 style="font-size: 1.25rem; color: var(--secondary-slate, #1E293B); font-weight: 700; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
-                        🎓 FET Academic Subject Pathways (Grades 10-12)
-                    </h3>
-                    <div style="display: flex; flex-direction: column; gap: 1rem;">
-                        <div>
-                            <h4 style="font-size: 0.95rem; font-weight: 700; color: var(--primary-red, #8B0000); margin-bottom: 0.25rem;">Science & Mathematics Stream</h4>
-                            <p style="font-size: 0.85rem; color: #475569; margin: 0;">Pure Mathematics, Physical Sciences, Life Sciences, Information Technology (CAT).</p>
-                        </div>
-                        <div>
-                            <h4 style="font-size: 0.95rem; font-weight: 700; color: var(--primary-red, #8B0000); margin-bottom: 0.25rem;">Commerce & Business Stream</h4>
-                            <p style="font-size: 0.85rem; color: #475569; margin: 0;">Accounting, Business Studies, Economics, Mathematical Literacy.</p>
-                        </div>
-                        <div>
-                            <h4 style="font-size: 0.95rem; font-weight: 700; color: var(--primary-red, #8B0000); margin-bottom: 0.25rem;">Humanities & Social Sciences</h4>
-                            <p style="font-size: 0.85rem; color: #475569; margin: 0;">History, Geography, Life Orientation, Home Language & First Additional Language.</p>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-
-            <!-- 3. Downloadable Application Pack CTA Section-->
-            <section id="application-pack" class="card" style="padding: 2rem; background: #F8FAFC; border-left: 4px solid var(--primary-red, #8B0000); margin-bottom: 2.5rem;">
-                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem;">
-                    <div>
-                        <h3 style="font-size: 1.25rem; font-weight: 700; color: var(--secondary-slate, #1E293B); margin-bottom: 0.5rem;">Download Official Application Package</h3>
-                        <p style="color: #475569; margin: 0; font-size: 0.95rem;">Includes printable registration forms, subject choice guidelines, and school policy overview.</p>
-                    </div>
-                    <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
-                        <a href="contact.html" class="btn btn-primary">Download Form (PDF)</a>
-                        <a href="tel:0216384577" class="btn btn-secondary">Call Office: (021) 638 4577</a>
-                    </div>
+                <div class="admissions-application-actions">
+                    <a class="btn btn-primary" href="mailto:info@phoenixsecondaryschool.co.za?subject=Admissions%20application%20pack">Request by email</a>
+                    <a class="btn btn-outline" href="tel:+27216384577">Call (021) 638 4577</a>
                 </div>
             </section>
 
-            <!-- 4. Admissions FAQ Accordion Section -->
-            <section class="card" style="padding: 2rem; margin-bottom: 2.5rem;">
-                <h3 style="font-size: 1.25rem; font-weight: 700; color: var(--secondary-slate, #1E293B); margin-bottom: 1.25rem;">Frequently Asked Admissions Questions</h3>
+            <section id="admissions-faq" class="card admissions-faq" aria-labelledby="faq-title">
+                <div class="admissions-section-heading admissions-faq-heading">
+                    <span class="admissions-eyebrow">More information</span>
+                    <h2 id="faq-title">Frequently asked questions</h2>
+                    <p>Answers to common questions from families applying to Phoenix Secondary School.</p>
+                </div>
 
-                <div style="display: flex; flex-direction: column; gap: 1rem;">
+                <div class="admissions-faq-list">
 
-                    <details style="border-bottom: 1px solid #E2E8F0; padding-bottom: 0.75rem;">
-                        <summary style="font-weight: 600; color: var(--secondary-slate, #1E293B); cursor: pointer; font-size: 1rem;">What are the primary feeder zones for Phoenix Secondary School?</summary>
-                        <p style="margin-top: 0.5rem; color: #475569; font-size: 0.9rem; line-height: 1.5;">Priority placement is given to learners residing in Manenberg and adjacent Western Cape Education Department (WCED) Metro Central feeder zones.</p>
+                    <details>
+                        <summary>What are the primary feeder zones for Phoenix Secondary School?</summary>
+                        <p>Priority placement is given to learners residing in Manenberg and adjacent Western Cape Education Department (WCED) Metro Central feeder zones.</p>
                     </details>
 
-                    <details style="border-bottom: 1px solid #E2E8F0; padding-bottom: 0.75rem;">
-                        <summary style="font-weight: 600; color: var(--secondary-slate, #1E293B); cursor: pointer; font-size: 1rem;">
+                    <details>
+                        <summary>
                           What are the school fees and fee exemption application procedures?  
                         </summary>
-                        <p style="margin-top: 0.5rem; color: #475569; font-size: 0.9rem; line-height: 1.5;">
+                        <p>
                             Fee structures and WCED fee exemption application forms are issued upon registration. Parents and legal guardians may apply for full or partial fee exemptions according to provincial education department guidelines.
                         </p>
                     </details>
 
-                    <details style="border-bottom: 1px solid #E2E8F0; padding-bottom: 0.75rem;">
-                        <summary style="font-weight: 600; color: var(--secondary-slate, #1E293B); cursor: pointer; font-size: 1rem;">
+                    <details>
+                        <summary>
                             What is the procedure for mid-year learner transfers?
                         </summary>
-                        <p style="margin-top: 0.5rem; color: #475569; font-size: 0.9rem; line-height: 1.5;">
+                        <p>
                             Mid-year transfers require an official transfer card from the previous school, the latest academic report card, proof of address, and administration approval based on subject stream availability.
                         </p>
                     </details>
 
-                    <details style="padding-bottom: 0.25rem;">
-                        <summary style="font-weight: 600; color: var(--secondary-slate, #1E293B); cursor: pointer; font-size: 1rem;">How are late applications handled?</summary>
-                        <p style="margin-top: 0.5rem; color: #475569; font-size: 0.9rem; line-height: 1.5;">Late applications are placed on an official waiting list subject to capacity and WCED district transfer approvals.</p>
+                    <details>
+                        <summary>How are late applications handled?</summary>
+                        <p>Late applications are placed on an official waiting list subject to capacity and WCED district transfer approvals.</p>
                     </details>
 
-                    <details style="border-bottom: 1px solid #E2E8F0; padding-bottom: 0.75rem;">
-                        <summary style="font-weight: 600; color: var(--secondary-slate, #1E293B); cursor: pointer; font-size: 1rem;">
+                    <details>
+                        <summary>
                             What age requirements apply for Grade 8 admission?
                         </summary>
-                        <p style="margin-top: 0.5rem; color: #475569; font-size: 0.9rem; line-height: 1.5;">
+                        <p>
                             Learners entering Grade 8 should turn 14 during their Grade 8 year, in accordance with standard Western Cape Education Department (WCED) age cohort policies.
                         </p>
                     </details>
 
-                    <details style="padding-bottom: 0.25rem;">
-                        <summary style="font-weight: 600; color: var(--secondary-slate, #1E293B); cursor: pointer; font-size: 1rem;">
+                    <details>
+                        <summary>
                             When and how will parents receive placement confirmation notices?
                         </summary>
-                        <p style="margin-top: 0.5rem; color: #475569; font-size: 0.9rem; line-height: 1.5;">
+                        <p>
                             Official placement offers and outcome notifications are communicated directly to parents via SMS, email, and the WCED online portal following district verification.
                         </p>
                     </details>
                 </div>
             </section>
 
-            <!-- 5. POPIA Data Compliance Notice -->
-             <footer class="card" style="padding: 1.25rem; background: #FFFBEB; border: 1px solid #FCD34D; text-align: center; border-radius: 8px;">
-                <p style="font-size: 0.85rem; color: #92400E; margin: 0; line-height: 1.5;">
-                   🔒 <strong>POPIA Compliance Notice:</strong> All personal information and certified documents collected during the admissions process are handled strictly in accordance with the Protection of Personal Information Act (POPIA) for official school administrative purposes only.
-                </p>
-             </footer>
+            <aside class="admissions-privacy" aria-label="Privacy notice">
+                <p><strong>POPIA compliance:</strong> Personal information and certified documents collected during the admissions process are handled in accordance with the Protection of Personal Information Act (POPIA) for official school administrative purposes.</p>
+            </aside>
         </main>
 
         <footer class="site-footer">
